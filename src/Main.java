@@ -16,5 +16,14 @@ public class Main {
         aluno.mostrarDados();
         System.out.println();
         aluno2.mostrarDados();
+
+        System.out.println();
+        Produto produto = new Produto();
+        produto.setNome("Sabonete");
+        produto.setPreco(2.50f);
+
+        System.out.println(produto.getNome()+ produto.getPreco());
+
     }
+
 }
